@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <button class="logout-btn" onclick="logout()">
+      Logout
+    </button>
+
+    <h1>Project Management Dashboard</h1>
+
+    <div class="stats">
+
+      <div class="stat-card">
+        <h3>Total Projects</h3>
+        <p id="projectCount">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Total Tasks</h3>
+        <p id="taskCount">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Completed Tasks</h3>
+        <p id="completedCount">0</p>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <h2>Create Project</h2>
+
+    <form id="projectForm">
+
+      <input
+        type="text"
+        id="projectTitle"
+        placeholder="Project Title"
+        required
+      >
+
+      <textarea
+        id="projectDescription"
+        placeholder="Project Description"
+      ></textarea>
+
+      <button type="submit">Create Project</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Create Task</h2>
+
+    <form id="taskForm">
+
+      <input
+        type="text"
+        id="taskTitle"
+        placeholder="Task Title"
+        required
+      >
+
+      <textarea
+        id="taskDescription"
+        placeholder="Task Description"
+      ></textarea>
+
+      <input type="date" id="dueDate">
+
+      <input
+        type="number"
+        id="projectId"
+        placeholder="Project ID"
+      >
+
+      <input
+        type="number"
+        id="assignedTo"
+        placeholder="Assign User ID"
+      >
+
+      <button type="submit">Create Task</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Projects</h2>
+
+    <div id="projectList" class="grid"></div>
+
+    <hr>
+
+    <h2>Tasks</h2>
+
+    <div id="taskList" class="grid"></div>
+
+  </div>
+
+  <script src="./js/app.js"></script>
+
+</body>
+</html>
